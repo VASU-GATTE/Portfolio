@@ -3,1067 +3,821 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Vasu Krishna Gatte, a 2025 Computer Science graduate focused on Java, Spring Boot, React and MySQL."
+    />
+    <meta name="theme-color" content="#0b1120" />
+    <meta
+      property="og:title"
+      content="Vasu Krishna Gatte | Java Full Stack Developer"
+    />
+    <meta
+      property="og:description"
+      content="Explore my projects, skills and journey as a Java Full Stack Developer."
+    />
+
     <title>Vasu Krishna Gatte | Java Full Stack Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
     />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
-    <header>
-      <nav class="navbar">
-        <div class="nav-brand">
-          Vasu Krishna<span class="brand-dot">.</span>
-        </div>
-        <ul class="nav-menu">
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo">Vasu Krishna<span>.</span></a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-menu" id="navMenu">
           <li><a href="#home" class="nav-link active">Home</a></li>
           <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#service" class="nav-link">Services</a></li>
-          <li><a href="#project" class="nav-link">Projects</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
-        <div class="nav-cta">
-          <a href="#contact" class="cta-btn">Let's Talk</a>
-        </div>
-        <div class="hamburger">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
+
+        <a href="#contact" class="nav-button"
+          >Let's Talk <i class="fas fa-arrow-up-right-from-square"></i
+        ></a>
       </nav>
     </header>
 
     <main>
-      <section id="home" class="section home">
+      <!-- HERO -->
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="eyebrow"
+              ><span class="status-dot"></span> Available for
+              opportunities</span
+            >
+
+            <p class="greeting">Hello, I'm</p>
+            <h1>Vasu Krishna <span>Gatte</span></h1>
+
+            <h2 class="hero-role">
+              <span id="rotatingProfession">Java Full Stack Developer</span>
+              <span class="typing-cursor">|</span>
+            </h2>
+
+            <p class="hero-description">
+              A 2025 Computer Science graduate focused on Java Full Stack
+              Development. I build practical web applications using Java, Spring
+              Boot, React.js and MySQL, with an interest in secure APIs, clean
+              backend design and intuitive user experiences.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary"
+                >Explore Projects <i class="fas fa-arrow-right"></i
+              ></a>
+              <a
+                href="Vasu_Krishna_Fresher_2025.pdf"
+                class="btn btn-outline"
+                download
+              >
+                <i class="fas fa-download"></i> Download Resume
+              </a>
+            </div>
+
+            <div class="social-links">
+              <a
+                href="https://github.com/VASU-GATTE"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub"
+              >
+                <i class="fab fa-github"></i>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/vasu-krishna-gatte"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="fab fa-linkedin-in"></i>
+              </a>
+              <a href="mailto:vasugatte8@gmail.com" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+              <a
+                href="https://wa.me/917382649069"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="profile-glow"></div>
+            <div class="profile-frame">
+              <img
+                src="images/Vasu_image.png"
+                alt="Vasu Krishna Gatte"
+                class="profile-image"
+              />
+            </div>
+
+            <div class="floating-card floating-java">
+              <i class="fab fa-java"></i>
+              <span>Java</span>
+            </div>
+            <div class="floating-card floating-spring">
+              <i class="fas fa-leaf"></i>
+              <span>Spring Boot</span>
+            </div>
+            <div class="floating-card floating-react">
+              <i class="fab fa-react"></i>
+              <span>React.js</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="container stats-grid">
+          <div class="stat-card">
+            <strong>2025</strong>
+            <span>B.Tech CSE Graduate</span>
+          </div>
+          <div class="stat-card">
+            <strong>Java</strong>
+            <span>Primary Development Focus</span>
+          </div>
+          <div class="stat-card">
+            <strong>Full Stack</strong>
+            <span>Frontend + Backend Projects</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section section-alt" id="about">
         <div class="container">
-          <div class="home-content">
-            <div class="home-text">
-              <div class="greeting">👋 Hello, I'm</div>
+          <div class="section-heading">
+            <span class="section-kicker">GET TO KNOW ME</span>
+            <h2>About <span>Me</span></h2>
+            <p>
+              A little about my background, interests and development journey.
+            </p>
+          </div>
 
-              <h1 class="hero-title">
-                <span class="accent">Vasu Krishna Gatte</span>
-              </h1>
+          <div class="about-grid">
+            <div class="about-image">
+              <img src="images/Vasu_image.png" alt="Vasu Krishna Gatte" />
+              <div class="image-caption">
+                <i class="fas fa-code"></i>
+                <span>Learning by building</span>
+              </div>
+            </div>
 
-              <h2 class="hero-subtitle" id="rotating-profession">
-                Java Full Stack Developer
-              </h2>
+            <div class="about-content">
+              <h3>Building practical solutions through code.</h3>
 
-              <p class="hero-desc">
-                Passionate Java Full Stack Developer with hands-on experience in
-                Java, Spring Boot, React.js, Hibernate, JDBC, Servlets, MySQL,
-                and RESTful API development. I enjoy building scalable web
-                applications that solve real-world problems while writing clean,
-                maintainable code. Currently enhancing my expertise through
-                real-world projects and continuously learning modern software
-                development technologies.
+              <p>
+                I'm <strong>Vasu Krishna Gatte</strong>, a 2025 Computer Science
+                graduate working toward a career as a Java Full Stack Developer.
+                I enjoy turning practical problems into useful web applications
+                and understanding how frontend, backend and database components
+                work together.
               </p>
 
-              <div class="hero-stats">
-                <div class="stat">
-                  <span class="stat-number">1+</span>
-                  <span class="stat-label">Major Full Stack Project</span>
-                </div>
+              <p>
+                My project work includes Java, Spring Boot, React.js,
+                JavaScript, Hibernate/JPA, JDBC, MySQL and REST APIs. I have
+                also completed Java Full Stack training at Codegnan IT
+                Solutions.
+              </p>
 
-                <div class="stat">
-                  <span class="stat-number">6+</span>
-                  <span class="stat-label">Technologies Mastered</span>
-                </div>
+              <p>
+                My goal is to grow as a Software Engineer by continuously
+                improving my technical skills, building useful applications and
+                contributing to development teams.
+              </p>
 
-                <div class="stat">
-                  <span class="stat-number">100%</span>
-                  <span class="stat-label">Passion For Coding</span>
+              <div class="about-details">
+                <div>
+                  <i class="fas fa-graduation-cap"></i
+                  ><span>B.Tech – Computer Science & Engineering</span>
+                </div>
+                <div>
+                  <i class="fas fa-map-marker-alt"></i
+                  ><span>Andhra Pradesh, India</span>
+                </div>
+                <div>
+                  <i class="fas fa-laptop-code"></i
+                  ><span>Java Full Stack Development</span>
+                </div>
+                <div>
+                  <i class="fas fa-envelope"></i
+                  ><span>vasugatte8@gmail.com</span>
                 </div>
               </div>
 
-              <div class="hero-actions">
-                <a href="#contact" class="hire-btn primary">
-                  <span>Hire Me</span>
+              <a href="#contact" class="text-link"
+                >Let's work together <i class="fas fa-arrow-right"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-kicker">MY TOOLKIT</span>
+            <h2>Technical <span>Skills</span></h2>
+            <p>
+              Technologies and tools I use while learning and building
+              applications.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card">
+              <div class="skill-card-heading">
+                <i class="fas fa-code"></i>
+                <h3>Programming</h3>
+              </div>
+              <div class="skill-tags">
+                <span>Java</span><span>Python</span><span>JavaScript</span>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="skill-card-heading">
+                <i class="fas fa-desktop"></i>
+                <h3>Frontend</h3>
+              </div>
+              <div class="skill-tags">
+                <span>HTML5</span><span>CSS3</span><span>React.js</span
+                ><span>Responsive Design</span>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="skill-card-heading">
+                <i class="fas fa-server"></i>
+                <h3>Backend</h3>
+              </div>
+              <div class="skill-tags">
+                <span>Spring Boot</span><span>REST APIs</span><span>JDBC</span
+                ><span>Hibernate / JPA</span>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="skill-card-heading">
+                <i class="fas fa-database"></i>
+                <h3>Database</h3>
+              </div>
+              <div class="skill-tags">
+                <span>MySQL</span><span>SQL</span
+                ><span>Relational Databases</span>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="skill-card-heading">
+                <i class="fas fa-toolbox"></i>
+                <h3>Tools</h3>
+              </div>
+              <div class="skill-tags">
+                <span>Git</span><span>GitHub</span><span>IntelliJ IDEA</span
+                ><span>VS Code</span><span>Postman</span><span>Maven</span>
+              </div>
+            </article>
+
+            <article class="skill-card">
+              <div class="skill-card-heading">
+                <i class="fas fa-brain"></i>
+                <h3>Core Concepts</h3>
+              </div>
+              <div class="skill-tags">
+                <span>OOP</span><span>Problem Solving</span><span>Teamwork</span
+                ><span>Debugging</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FOCUS -->
+      <section class="section section-alt" id="focus">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-kicker">WHAT I WORK ON</span>
+            <h2>Areas of <span>Focus</span></h2>
+            <p>
+              Areas I actively practice through coursework and personal
+              projects.
+            </p>
+          </div>
+
+          <div class="focus-grid">
+            <article class="focus-card">
+              <i class="fab fa-java"></i>
+              <h3>Java Backend Development</h3>
+              <p>
+                Building backend features using Java, Spring Boot, layered
+                application structure and RESTful APIs.
+              </p>
+            </article>
+
+            <article class="focus-card">
+              <i class="fas fa-shield-alt"></i>
+              <h3>Authentication & Security</h3>
+              <p>
+                Practicing authentication flows with Spring Security, JWT access
+                and refresh tokens, and protected endpoints.
+              </p>
+            </article>
+
+            <article class="focus-card">
+              <i class="fab fa-react"></i>
+              <h3>Frontend Integration</h3>
+              <p>
+                Creating React interfaces and connecting them to backend
+                services through HTTP APIs.
+              </p>
+            </article>
+
+            <article class="focus-card">
+              <i class="fas fa-database"></i>
+              <h3>Database Integration</h3>
+              <p>
+                Working with relational data, entity relationships, persistence
+                and SQL queries.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-kicker">MY RECENT WORK</span>
+            <h2>Featured <span>Projects</span></h2>
+            <p>
+              A selection of applications that demonstrate my practical
+              development work.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card project-featured">
+              <div class="project-image">
+                <img
+                  src="images/expenseflow.png"
+                  alt="ExpenseFlow personal expense management dashboard"
+                  loading="lazy"
+                />
+              </div>
+              <!-- ExpenseFlow Project -->
+              <div class="project-info">
+                <h3>ExpenseFlow – Expense Management System</h3>
+
+                <p>
+                  A full-stack expense management application designed to help
+                  users organize finances and monitor spending. Users can
+                  securely register, log in, manage personal expenses, and
+                  review their financial activity through an intuitive dashboard
+                  with insights.
+                </p>
+
+                <p>
+                  Developed RESTful APIs using Java and Spring Boot, implemented
+                  JWT-based authentication with access and refresh tokens, and
+                  integrated MySQL through Hibernate/JPA for reliable persistent
+                  storage and management of user accounts and expense records
+                  efficiently.
+                </p>
+
+                <div class="project-tags">
+                  <span>Java 21</span>
+                  <span>Spring Boot</span>
+                  <span>React.js</span>
+                  <span>JavaScript</span>
+                  <span>MySQL</span>
+                  <span>REST APIs</span>
+                  <span>Spring Security</span>
+                  <span>JWT</span>
+                  <span>Hibernate / JPA</span>
+                  <span>Maven</span>
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                </div>
+
+                <a
+                  class="project-link"
+                  href="https://github.com/VASU-GATTE?tab=repositories"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Browse GitHub Repositories
                   <i class="fas fa-arrow-right"></i>
                 </a>
-
-                <a href="Resume.pdf" download class="hire-btn secondary">
-                  <i class="fas fa-download"></i>
-                  <span>Download Resume</span>
-                </a>
               </div>
-
-              <div class="social-links">
-                <a
-                  href="https://www.linkedin.com/in/vasu-krishna-gatte"
-                  target="_blank"
-                  class="social-icon linkedin"
-                >
-                  <i class="fab fa-linkedin-in"></i>
-                </a>
-
-                <a
-                  href="https://github.com/VASU-GATTE"
-                  target="_blank"
-                  class="social-icon github"
-                >
-                  <i class="fab fa-github"></i>
-                </a>
-
-                <a href="mailto:vasugatte8@gmail.com" class="social-icon">
-                  <i class="fas fa-envelope"></i>
-                </a>
-
-                <a
-                  href="https://wa.me/917382649069"
-                  target="_blank"
-                  class="social-icon whatsapp"
-                >
-                  <i class="fab fa-whatsapp"></i>
-                </a>
-              </div>
-            </div>
-
-            <div class="home-image">
-              <div class="image-container">
+            </article>
+            <!--  Smart Study Project -->
+            <article class="project-card">
+              <div class="project-image">
                 <img
-                  src="images/Vasu_image.png"
-                  alt="Vasu Krishna Gatte"
-                  class="profile-image"
+                  src="images/SmartStudy.png"
+                  alt="Smart Study Assistant project"
+                  loading="lazy"
                 />
-
-                <div class="floating-card card-1">
-                  <i class="fab fa-java"></i>
-                  <span>Java Expert</span>
-                </div>
-
-                <div class="floating-card card-2">
-                  <i class="fas fa-layer-group"></i>
-                  <span>Spring Boot</span>
-                </div>
-
-                <div class="floating-card card-3">
-                  <i class="fab fa-react"></i>
-                  <span>React.js</span>
-                </div>
               </div>
-            </div>
-          </div>
-        </div>
-      </section>
 
-      <section id="about" class="section about">
-        <div class="container">
-          <div class="about-content">
-            <div class="about-image">
-              <div class="image-wrapper">
-                <img
-                  src="images/Vasu_image.png"
-                  alt="Vasu Krishna Gatte"
-                  class="about-img"
-                />
+              <div class="project-info">
+                <h3>Smart Study Assistant – AI-Powered Learning Platform</h3>
 
-                <div class="experience-badge">
-                  <span class="badge-number">2025</span>
-                  <span class="badge-text"
-                    >Started<br />Professional Journey</span
-                  >
-                </div>
-              </div>
-            </div>
-
-            <div class="about-text">
-              <h2 class="section-title">About Me</h2>
-
-              <div class="about-description">
                 <p>
-                  Hello! I'm <strong>Vasu Krishna Gatte</strong>, an aspiring
-                  <strong>Java Full Stack Developer</strong> with a strong
-                  passion for designing and developing modern web applications.
-                  I enjoy transforming ideas into scalable software solutions
-                  using Java and modern web technologies.
+                  A full-stack AI-powered learning platform designed to make
+                  studying smarter and more efficient. Students can upload and
+                  organize study notes, generate AI-powered summaries and
+                  quizzes, and track their learning progress through an
+                  interactive dashboard.
                 </p>
 
                 <p>
-                  I have hands-on experience in Java, Spring Boot, React.js,
-                  JDBC, Hibernate, MySQL, HTML, CSS, JavaScript, and RESTful
-                  APIs. During my training at Codegnan IT Solutions, I worked on
-                  real-world projects that strengthened my backend, frontend,
-                  and database development skills.
+                  Developed RESTful APIs using Java and Spring Boot, integrated
+                  MySQL for storing user data, study materials, quiz results and
+                  learning analytics, and built a responsive React.js interface
+                  for a seamless learning experience across devices.
                 </p>
 
-                <p>
-                  My goal is to become a skilled Software Engineer by
-                  continuously learning new technologies, building impactful
-                  applications, and contributing to innovative development
-                  teams. I believe in writing clean, efficient, and maintainable
-                  code while constantly improving my technical and
-                  problem-solving abilities.
-                </p>
-              </div>
-
-              <div class="about-highlights">
-                <div class="highlight">
-                  <i class="fas fa-graduation-cap"></i>
-                  <div>
-                    <h4>Education</h4>
-                    <p>B.Tech - Computer Science & Engineering</p>
-                  </div>
-                </div>
-
-                <div class="highlight">
-                  <i class="fas fa-map-marker-alt"></i>
-                  <div>
-                    <h4>Location</h4>
-                    <p>Vijayawada, Andhra Pradesh, India</p>
-                  </div>
-                </div>
-
-                <div class="highlight">
-                  <i class="fas fa-briefcase"></i>
-                  <div>
-                    <h4>Experience</h4>
-                    <p>Java Full Stack Trainee at Codegnan IT Solutions</p>
-                  </div>
-                </div>
-
-                <div class="highlight">
-                  <i class="fas fa-code"></i>
-                  <div>
-                    <h4>Specialization</h4>
-                    <p>Java • Spring Boot • React.js • MySQL</p>
-                  </div>
-                </div>
-
-                <div class="highlight">
-                  <i class="fas fa-laptop-code"></i>
-                  <div>
-                    <h4>Current Focus</h4>
-                    <p>Building Full Stack Applications & REST APIs</p>
-                  </div>
-                </div>
-
-                <div class="highlight">
-                  <i class="fas fa-lightbulb"></i>
-                  <div>
-                    <h4>Strengths</h4>
-                    <p>
-                      Problem Solving, Teamwork, Adaptability & Continuous
-                      Learning
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="about-actions">
-                <a href="Resume.pdf" download class="about-btn">
-                  <span>Download Resume</span>
-                  <i class="fas fa-download"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Skills Section -->
-      <section id="skills" class="section skills">
-        <div class="container">
-          <h2 class="section-title">Skills & Expertise</h2>
-
-          <div class="skills-content">
-            <div class="skills-grid">
-              <!-- Programming Languages -->
-              <div class="skill-category">
-                <h3>Programming Languages</h3>
-
-                <div class="skill-items">
-                  <div class="skill-item">
-                    <i class="fab fa-java"></i>
-                    <span>Java</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 95%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fab fa-python"></i>
-                    <span>Python</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 75%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Frontend -->
-
-              <div class="skill-category">
-                <h3>Frontend Development</h3>
-
-                <div class="skill-items">
-                  <div class="skill-item">
-                    <i class="fab fa-html5"></i>
-                    <span>HTML5</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 95%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fab fa-css3-alt"></i>
-                    <span>CSS3</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fab fa-js-square"></i>
-                    <span>JavaScript</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 88%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fab fa-react"></i>
-                    <span>React.js</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Backend -->
-
-              <div class="skill-category">
-                <h3>Backend Development</h3>
-
-                <div class="skill-items">
-                  <div class="skill-item">
-                    <i class="fab fa-java"></i>
-                    <span>Spring Boot</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fas fa-server"></i>
-                    <span>REST APIs</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 88%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fas fa-database"></i>
-                    <span>JDBC</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fas fa-layer-group"></i>
-                    <span>Hibernate</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 85%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fas fa-code"></i>
-                    <span>Servlets & JSP</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 82%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Database -->
-
-              <div class="skill-category">
-                <h3>Database</h3>
-
-                <div class="skill-items">
-                  <div class="skill-item">
-                    <i class="fas fa-database"></i>
-                    <span>MySQL</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Tools -->
-
-              <div class="skill-category">
-                <h3>Tools & Technologies</h3>
-
-                <div class="skill-items">
-                  <div class="skill-item">
-                    <i class="fab fa-git-alt"></i>
-                    <span>Git & GitHub</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fas fa-laptop-code"></i>
-                    <span>IntelliJ IDEA</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fas fa-code"></i>
-                    <span>VS Code</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 95%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fas fa-desktop"></i>
-                    <span>Eclipse IDE</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 85%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Soft Skills -->
-
-              <div class="skill-category">
-                <h3>Professional Skills</h3>
-
-                <div class="skill-items">
-                  <div class="skill-item">
-                    <i class="fas fa-comments"></i>
-                    <span>Communication</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fas fa-users"></i>
-                    <span>Teamwork</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 95%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fas fa-lightbulb"></i>
-                    <span>Problem Solving</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-
-                  <div class="skill-item">
-                    <i class="fas fa-sync-alt"></i>
-                    <span>Adaptability</span>
-                    <div class="skill-bar">
-                      <div class="skill-fill" style="width: 90%"></div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Services Section -->
-      <section id="service" class="section services">
-        <div class="container">
-          <h2 class="section-title">What I Do</h2>
-
-          <div class="services-content">
-            <div class="services-grid">
-              <!-- Service 1 -->
-
-              <div class="service-card">
-                <div class="service-icon">
-                  <i class="fab fa-java"></i>
-                </div>
-
-                <h3>Java Backend Development</h3>
-
-                <p>
-                  Develop secure and scalable backend applications using Java,
-                  Spring Boot, JDBC, Hibernate, Servlets, and RESTful APIs with
-                  clean architecture and best coding practices.
-                </p>
-
-                <div class="service-features">
-                  <span>Spring Boot</span>
-                  <span>REST APIs</span>
-                  <span>Hibernate</span>
-                </div>
-              </div>
-
-              <!-- Service 2 -->
-
-              <div class="service-card">
-                <div class="service-icon">
-                  <i class="fas fa-laptop-code"></i>
-                </div>
-
-                <h3>Full Stack Web Development</h3>
-
-                <p>
-                  Build complete web applications by integrating responsive
-                  frontend interfaces with powerful backend services and
-                  relational databases.
-                </p>
-
-                <div class="service-features">
+                <div class="project-tags">
                   <span>Java</span>
-                  <span>React.js</span>
-                  <span>MySQL</span>
-                </div>
-              </div>
-
-              <!-- Service 3 -->
-
-              <div class="service-card">
-                <div class="service-icon">
-                  <i class="fas fa-code"></i>
-                </div>
-
-                <h3>REST API Development</h3>
-
-                <p>
-                  Design and implement RESTful APIs for seamless communication
-                  between frontend applications and backend systems while
-                  following industry standards.
-                </p>
-
-                <div class="service-features">
-                  <span>CRUD APIs</span>
-                  <span>JSON</span>
                   <span>Spring Boot</span>
-                </div>
-              </div>
-
-              <!-- Service 4 -->
-
-              <div class="service-card">
-                <div class="service-icon">
-                  <i class="fas fa-database"></i>
-                </div>
-
-                <h3>Database Design & Integration</h3>
-
-                <p>
-                  Design relational databases, write optimized SQL queries, and
-                  integrate MySQL databases efficiently into Java applications.
-                </p>
-
-                <div class="service-features">
-                  <span>MySQL</span>
-                  <span>JDBC</span>
-                  <span>Optimization</span>
-                </div>
-              </div>
-
-              <!-- Service 5 -->
-
-              <div class="service-card">
-                <div class="service-icon">
-                  <i class="fab fa-react"></i>
-                </div>
-
-                <h3>Responsive Frontend Development</h3>
-
-                <p>
-                  Create responsive and user-friendly interfaces using HTML,
-                  CSS, JavaScript, and React.js to deliver excellent user
-                  experiences across devices.
-                </p>
-
-                <div class="service-features">
-                  <span>HTML</span>
-                  <span>CSS</span>
                   <span>React.js</span>
+                  <span>JavaScript</span>
+                  <span>MySQL</span>
+                  <span>REST APIs</span>
+                  <span>Gemini API</span>
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>Maven</span>
+                  <span>Hibernate</span>
+                  <span>Git & GitHub</span>
                 </div>
+
+                <a
+                  class="project-link"
+                  href="https://github.com/VASU-GATTE/Smart-Study-Assistant"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Source Code <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </article>
+
+            <!-- Hospital Management Project -->
+            <article class="project-card">
+              <div class="project-image">
+                <img
+                  src="images/hospital-management.png"
+                  alt="Employee Management REST API"
+                  loading="lazy"
+                />
               </div>
 
-              <!-- Service 6 -->
-
-              <div class="service-card">
-                <div class="service-icon">
-                  <i class="fas fa-brain"></i>
-                </div>
-
-                <h3>AI-Powered Web Applications</h3>
+              <div class="project-info">
+                <h3>Hospital Management System – Backend Application</h3>
 
                 <p>
-                  Build intelligent web applications by integrating AI-powered
-                  features such as automated note summarization, quiz
-                  generation, and smart learning workflows.
+                  A hospital management system to organize doctor, patient, and
+                  visit records through RESTful APIs. It supports creating,
+                  retrieving, updating, and deleting records, while allowing
+                  users to view visits associated with doctors and patients.
                 </p>
 
-                <div class="service-features">
-                  <span>AI Integration</span>
-                  <span>Automation</span>
-                  <span>Innovation</span>
+                <p>
+                  Developed with Java and Spring Boot, the application uses
+                  Spring Data JPA and MySQL for persistence, custom exceptions
+                  and centralized error handling for reliable responses, logging
+                  for request tracking, and OpenAPI documentation for API
+                  exploration.
+                </p>
+
+                <div class="project-tags">
+                  <span>Java 17</span>
+                  <span>Spring Boot</span>
+                  <span>Spring Web</span>
+                  <span>Spring Data JPA</span>
+                  <span>Hibernate</span>
+                  <span>MySQL</span>
+                  <span>REST APIs</span>
+                  <span>Maven</span>
+                  <span>Lombok</span>
+                  <span>MapStruct</span>
+                  <span>Swagger / OpenAPI</span>
+                  <span>Git & GitHub</span>
                 </div>
+
+                <a
+                  class="project-link"
+                  href="https://github.com/VASU-GATTE/Hospital-Management-System-Backend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Source Code
+                  <i class="fas fa-arrow-right"></i>
+                </a>
               </div>
-            </div>
+            </article>
+
+            <!-- PortFolio Project -->
+            <article class="project-card">
+              <div class="project-image">
+                <img
+                  src="images/portfolio.png"
+                  alt="Personal portfolio website"
+                  loading="lazy"
+                />
+              </div>
+
+              <div class="project-info">
+                <h3>Personal Portfolio – Developer Showcase Website</h3>
+
+                <p>
+                  A responsive portfolio website showcasing my projects,
+                  technical skills, education, and development journey. It gives
+                  visitors an overview of my background, featured applications,
+                  and contact information through an accessible interface
+                  designed for desktop and mobile devices.
+                </p>
+
+                <p>
+                  Built with HTML, CSS, and JavaScript, it includes interactive
+                  navigation, responsive layouts, project showcases, dedicated
+                  sections for skills and experience, professional links, and an
+                  EmailJS contact form for recruiters and potential
+                  collaborators.
+                </p>
+
+                <div class="project-tags">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>JavaScript</span>
+                  <span>Responsive Design</span>
+                  <span>DOM Manipulation</span>
+                  <span>EmailJS</span>
+                  <span>Font Awesome</span>
+                  <span>Frontend Development</span>
+                  <span>UI Design</span>
+                  <span>Git</span>
+                  <span>GitHub</span>
+                  <span>Vercel</span>
+                </div>
+
+                <a
+                  class="project-link"
+                  href="https://vasukrishnadev.vercel.app/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  View Live Portfolio
+                  <i class="fas fa-arrow-right"></i>
+                </a>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- Projects Section -->
-      <section id="project" class="section projects">
+      <!-- EDUCATION -->
+      <section class="section section-alt" id="education">
         <div class="container">
-          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-heading">
+            <span class="section-kicker">MY BACKGROUND</span>
+            <h2>Education & <span>Training</span></h2>
+            <p>My academic background and technical learning.</p>
+          </div>
 
-          <div class="projects-content">
-            <div class="projects-grid">
-              <!-- Project 1 -->
-
-              <div class="project-card">
-                <div class="project-image">
-                  <img
-                    src="images/SmartStudy.png"
-                    alt="Smart Study Assistant"
-                  />
-
-                  <div class="project-overlay">
-                    <div class="project-links">
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
-                      </a>
-
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-info">
-                  <h3>Smart Study Assistant</h3>
-
-                  <p>
-                    A full-stack AI-powered learning platform that enables
-                    students to upload notes, generate AI summaries and quizzes,
-                    monitor learning progress, and securely manage study
-                    materials. Developed using Java, Spring Boot, React.js,
-                    MySQL, and REST APIs.
-                  </p>
-
-                  <div class="project-tech">
-                    <span>Java</span>
-                    <span>Spring Boot</span>
-                    <span>React.js</span>
-                    <span>MySQL</span>
-                  </div>
-                </div>
+          <div class="education-grid">
+            <article class="education-card">
+              <div class="education-icon">
+                <i class="fas fa-graduation-cap"></i>
               </div>
-
-              <!-- Project 2 -->
-
-              <div class="project-card">
-                <div class="project-image">
-                  <img src="images/portfolio.png" alt="Portfolio Website" />
-
-                  <div class="project-overlay">
-                    <div class="project-links">
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
-                      </a>
-
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-info">
-                  <h3>Personal Portfolio Website</h3>
-
-                  <p>
-                    Designed and developed a modern responsive portfolio to
-                    showcase my technical skills, projects, education, and
-                    experience using HTML, CSS, JavaScript, and responsive web
-                    design principles.
-                  </p>
-
-                  <div class="project-tech">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                  </div>
-                </div>
+              <div>
+                <span class="education-year">2025</span>
+                <h3>B.Tech – Computer Science and Engineering</h3>
+                <p>Dvr & Dr. Hs Mic College of Technology</p>
+                <span class="education-meta">Bachelor's Degree</span>
               </div>
+            </article>
 
-              <!-- Project 3 -->
-
-              <div class="project-card">
-                <div class="project-image">
-                  <img src="images/emp.png" alt="REST API" />
-
-                  <div class="project-overlay">
-                    <div class="project-links">
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
-                      </a>
-
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-info">
-                  <h3>Employee Management REST API</h3>
-
-                  <p>
-                    Developed a RESTful backend application using Java, Spring
-                    Boot, Hibernate, and MySQL supporting CRUD operations with
-                    efficient database integration.
-                  </p>
-
-                  <div class="project-tech">
-                    <span>Spring Boot</span>
-                    <span>Hibernate</span>
-                    <span>REST API</span>
-                    <span>MySQL</span>
-                  </div>
-                </div>
+            <article class="education-card">
+              <div class="education-icon">
+                <i class="fas fa-laptop-code"></i>
               </div>
-
-              <!-- Project 4
-
-              <div class="project-card">
-                <div class="project-image">
-                  <img src="images/reactdashboard.png" alt="Dashboard" />
-
-                  <div class="project-overlay">
-                    <div class="project-links">
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
-                      </a>
-
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-info">
-                  <h3>Student Dashboard</h3>
-
-                  <p>
-                    Built a responsive React.js dashboard that displays student
-                    performance, progress tracking, and learning analytics with
-                    a clean and user-friendly interface.
-                  </p>
-
-                  <div class="project-tech">
-                    <span>React.js</span>
-                    <span>JavaScript</span>
-                    <span>CSS</span>
-                  </div>
-                </div>
+              <div>
+                <span class="education-year">Technical Training</span>
+                <h3>Java Full Stack Development</h3>
+                <p>Codegnan IT Solutions</p>
+                <span class="education-meta"
+                  >Java · Spring Boot · Web Development · Database
+                  Fundamentals</span
+                >
               </div>
-
-              <!-- Project 5
-
-              <div class="project-card">
-                <div class="project-image">
-                  <img src="images/mysql.png" alt="Database Project" />
-
-                  <div class="project-overlay">
-                    <div class="project-links">
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
-                      </a>
-
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-info">
-                  <h3>Database Management System</h3>
-
-                  <p>
-                    Designed and implemented relational database schemas,
-                    optimized SQL queries, and integrated MySQL with Java
-                    applications using JDBC for efficient data management.
-                  </p>
-
-                  <div class="project-tech">
-                    <span>MySQL</span>
-                    <span>JDBC</span>
-                    <span>SQL</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Project 6
-
-              <div class="project-card">
-                <div class="project-image">
-                  <img src="images/fullstack.png" alt="Java Full Stack" />
-
-                  <div class="project-overlay">
-                    <div class="project-links">
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fas fa-external-link-alt"></i>
-                      </a>
-
-                      <a href="#" target="_blank" class="project-link">
-                        <i class="fab fa-github"></i>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="project-info">
-                  <h3>Java Full Stack Applications</h3>
-
-                  <p>
-                    Developed multiple practice applications during Java Full
-                    Stack training covering authentication, CRUD operations,
-                    REST APIs, frontend integration, and database connectivity.
-                  </p>
-
-                  <div class="project-tech">
-                    <span>Java</span>
-                    <span>Spring Boot</span>
-                    <span>React.js</span>
-                    <span>MySQL</span>
-                  </div>
-                </div>
-              </div> -->
-            </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <!-- Contact Section -->
-      <section id="contact" class="section contact">
+      <!-- CONTACT -->
+      <section class="section" id="contact">
         <div class="container">
-          <h2 class="section-title">Let's Build Something Amazing Together</h2>
+          <div class="section-heading">
+            <span class="section-kicker">GET IN TOUCH</span>
+            <h2>Let's <span>Connect</span></h2>
+            <p>
+              Have an opportunity or want to discuss a project? Send me a
+              message.
+            </p>
+          </div>
 
-          <div class="contact-content">
-            <!-- Contact Information -->
+          <div class="contact-grid">
+            <div class="contact-details">
+              <h3>Let's start a conversation.</h3>
+              <p>
+                I'm open to entry-level software development opportunities,
+                internships and meaningful collaborations.
+              </p>
 
-            <div class="contact-info">
-              <div class="contact-item">
-                <div class="contact-icon">
-                  <i class="fas fa-envelope"></i>
-                </div>
+              <a href="mailto:vasugatte8@gmail.com" class="contact-item">
+                <span class="contact-icon"
+                  ><i class="fas fa-envelope"></i
+                ></span>
+                <span
+                  ><small>Email</small
+                  ><strong>vasugatte8@gmail.com</strong></span
+                >
+              </a>
 
-                <div class="contact-details">
-                  <h3>Email</h3>
+              <a href="tel:+917382649069" class="contact-item">
+                <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                <span><small>Phone</small><strong>+91 7382649069</strong></span>
+              </a>
 
-                  <p>vasugatte8@gmail.com</p>
+              <a
+                href="https://www.linkedin.com/in/vasu-krishna-gatte"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item"
+              >
+                <span class="contact-icon"
+                  ><i class="fab fa-linkedin-in"></i
+                ></span>
+                <span
+                  ><small>LinkedIn</small><strong>Connect with me</strong></span
+                >
+              </a>
 
-                  <a href="mailto:vasugatte8@gmail.com"> Send Email </a>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-icon">
-                  <i class="fas fa-phone"></i>
-                </div>
-
-                <div class="contact-details">
-                  <h3>Phone</h3>
-
-                  <p>+91 7382649069</p>
-
-                  <a href="tel:+917382649069"> Call Now </a>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-icon">
-                  <i class="fas fa-map-marker-alt"></i>
-                </div>
-
-                <div class="contact-details">
-                  <h3>Location</h3>
-
-                  <p>Vijayawada, Andhra Pradesh, India</p>
-
-                  <a
-                    href="https://maps.google.com/?q=Vijayawada"
-                    target="_blank"
-                  >
-                    View on Map
-                  </a>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-icon">
-                  <i class="fab fa-linkedin"></i>
-                </div>
-
-                <div class="contact-details">
-                  <h3>LinkedIn</h3>
-
-                  <p>Connect Professionally</p>
-
-                  <a
-                    href="https://www.linkedin.com/in/vasu-krishna-gatte"
-                    target="_blank"
-                  >
-                    Visit Profile
-                  </a>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-icon">
-                  <i class="fab fa-github"></i>
-                </div>
-
-                <div class="contact-details">
-                  <h3>GitHub</h3>
-
-                  <p>Explore My Projects</p>
-
-                  <a href="https://github.com/VASU-GATTE" target="_blank">
-                    View Repository
-                  </a>
-                </div>
-              </div>
-
-              <div class="contact-item">
-                <div class="contact-icon">
-                  <i class="fab fa-whatsapp"></i>
-                </div>
-
-                <div class="contact-details">
-                  <h3>WhatsApp</h3>
-
-                  <p>Available for Quick Chat</p>
-
-                  <a href="https://wa.me/917382649069" target="_blank">
-                    Send Message
-                  </a>
-                </div>
-              </div>
+              <a
+                href="https://github.com/VASU-GATTE"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-item"
+              >
+                <span class="contact-icon"><i class="fab fa-github"></i></span>
+                <span
+                  ><small>GitHub</small
+                  ><strong>Explore my repositories</strong></span
+                >
+              </a>
             </div>
 
-            <!-- Contact Form -->
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <label for="name">Your Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
 
-            <div class="contact-form">
-              <form id="contactForm">
-                <div class="form-group">
-                  <input type="text" id="name" name="name" required />
+              <div class="form-row">
+                <label for="email">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
 
-                  <label for="name"> Full Name </label>
-                </div>
+              <div class="form-row">
+                <label for="subject">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="What is this about?"
+                  required
+                />
+              </div>
 
-                <div class="form-group">
-                  <input type="email" id="email" name="email" required />
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message..."
+                  required
+                ></textarea>
+              </div>
 
-                  <label for="email"> Email Address </label>
-                </div>
+              <button type="submit" class="btn btn-primary submit-button">
+                <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+              </button>
 
-                <div class="form-group">
-                  <input type="text" id="subject" name="subject" required />
-
-                  <label for="subject"> Subject </label>
-                </div>
-
-                <div class="form-group">
-                  <textarea
-                    id="message"
-                    name="message"
-                    rows="6"
-                    required
-                  ></textarea>
-
-                  <label for="message"> Tell me about your project... </label>
-                </div>
-
-                <button type="submit" class="submit-btn">
-                  <span> Send Message </span>
-
-                  <i class="fas fa-paper-plane"></i>
-                </button>
-              </form>
-            </div>
+              <p
+                class="form-status"
+                id="formStatus"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
-          <h3>Vasu Krishna</h3>
+      <div class="container footer-content">
+        <a href="#home" class="logo">Vasu Krishna<span>.</span></a>
+        <p>
+          Java Full Stack Developer | Building practical applications through
+          code.
+        </p>
 
-          <p>
-            Java Full Stack Developer passionate about building scalable,
-            responsive, and user-focused web applications.
-          </p>
+        <div class="footer-social">
+          <a
+            href="https://github.com/VASU-GATTE"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/vasu-krishna-gatte"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+          <a href="mailto:vasugatte8@gmail.com" aria-label="Email"
+            ><i class="fas fa-envelope"></i
+          ></a>
+        </div>
 
-          <div class="footer-social">
-            <a href="https://github.com/VASU-GATTE" target="_blank">
-              <i class="fab fa-github"></i>
-            </a>
-
-            <a href="https://www.linkedin.com/in/vasu-krishna-gatte" target="_blank">
-              <i class="fab fa-linkedin"></i>
-            </a>
-
-            <a href="mailto:vasugatte8@gmail.com">
-              <i class="fas fa-envelope"></i>
-            </a>
-          </div>
-
-          <div class="footer-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#service">Services</a>
-            <a href="#project">Projects</a>
-            <a href="#contact">Contact</a>
-          </div>
-
-          <div class="footer-bottom">
-            <p>© 2026 Vasu Krishna. All Rights Reserved.</p>
-
-            <p>Designed & Developed with ❤️ using HTML, CSS & JavaScript.</p>
-          </div>
+        <div class="footer-bottom">
+          <span
+            >© <span id="currentYear"></span> Vasu Krishna Gatte. All rights
+            reserved.</span
+          >
+          <a href="#home">Back to top ↑</a>
         </div>
       </div>
     </footer>
 
+    <!-- EmailJS SDK -->
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script>
-      (function () {
-        emailjs.init({
-          publicKey: "hPB81Yqy5EdRRU8GJ",
-        });
-      })();
+      emailjs.init({ publicKey: "hPB81Yqy5EdRRU8GJ" });
     </script>
     <script src="script.js"></script>
   </body>
